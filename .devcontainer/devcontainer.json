@@ -1,0 +1,22 @@
+{
+  "name": "MySQL Dev Container",
+  "dockerComposeFile": ["../docker-compose.yml"],
+  "service": "db",
+  "workspaceFolder": "/workspace",
+  "remoteEnv": {
+    "MYSQL_PASSWORD": "${{ secrets.MYSQL_PASSWORD }}"
+  },
+  "mounts": [
+    "source=${localWorkspaceFolder}/workspace,target=/workspace,type=bind,consistency=cached"
+  ], 
+  "customizations": {
+    "vscode": {
+      "extensions": [
+         "yahyabatulu.vscode-markdown-alert",
+         "bierner.github-markdown-preview",
+         "bierner. markdown-preview-github-styles",
+         "oderwat.indent-rainbow"
+      ]
+    }
+  }
+}
